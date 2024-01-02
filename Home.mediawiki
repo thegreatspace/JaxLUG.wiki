@@ -1,4 +1,4 @@
-**# # Welcome to the JaxLUG wiki!**
+<h1>Welcome to the JaxLUG wiki!</h1>
 
 The JaxLUG repository should have all the pages required to publish and maintain the JaxLUG webpage. 
 
